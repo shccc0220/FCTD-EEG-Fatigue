@@ -1,0 +1,15 @@
+# Data and generated MATLAB artifacts
+*.mat
+*.fig
+*.asv
+*.mlx
+*.slx
+
+# Tabular/temporary experiment outputs
+*.xlsx
+*.csv
+*.tmp
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
